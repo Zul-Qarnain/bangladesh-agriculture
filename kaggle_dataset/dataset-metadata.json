@@ -1,0 +1,8 @@
+{
+  "id": "shihabdev20/bangladesh-agriculture-crops-1970-2025",
+  "title": "Bangladesh Agriculture Crops 1970-2025",
+  "subtitle": "Bangladesh major crops area and production by district and division from BBS.",
+  "description": "District- and division-level area and production for Bangladesh major crops (Aus, Aman, Boro rice, Jute, Potato, Wheat), compiled from BBS 45 Years Agriculture Statistics, Yearbooks 2014-2025, and independent archives (CGPRT WP54, World Bank 2761/4822, Dataverse QF6PJW). Private working dataset. 1969-70..2024-25.",
+  "licenses": [{"name": "other"}],
+  "isPrivate": true
+}

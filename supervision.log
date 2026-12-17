@@ -1,0 +1,1347 @@
+=== 2026-12-15T21:32:04 ===
+opencode_procs=2
+deliverables_count=0
+2
+--deliv--
+--log--
+   9 Chandpur            10690           4326        13.55    1.250       5407     6596          2669        13.77     1.270      3390
+  10 Chattogram          61269           24795       18.21    1.680      41646     33046         13374       18.46     1.703      22771
+  11 Cumilla             25006           10120       16.02    1.478      14953     22012         8908        16.20     1.494      13311
+  12 Cox’s Bazar          8836           3576        17.26    1.592       5693     5608          2270        17.55     1.619      3674
+> build · deepseek-v4.1-flash-free
+[0m← [0mWrite cache_words.py
+Created file successfully: cache_words.py
+> build · deepseek-v4.1-flash-free
+=== 2026-12-15T22:03:09 ===
+opencode_procs=2
+deliverables_count=0
+2
+--deliv--
+--log--
+      9    Lakshmipur                        43889     24967              40705     37803       84594      62770     41226     21975      41228      35919     8
+     10    Feni                              11151      6714              19583     20541       30734      27255     11609      6236      21572      20799     3
+     11    Rangamati                         13094      7380               3037      2519       16131       9899     11283      7354       2753       2614     1
+2002-03 (3073360.0, 1850700.0)
+2003-04 (2971700.0, 1831840.0)
+2012-13 (2602297.0, 2158238.0)
+2013-14 (2597651.0, 2326037.0)
+> build · deepseek-v4.1-flash-free
+=== 2026-12-15T22:34:09 ===
+opencode_procs=2
+deliverables_count=1
+2
+--deliv--
+-rw-rw-r-- 1 admin admin 20779 Dec 15 22:19 /home/admin/agri-dataset/validate_report.txt
+--log--
+  Bangladesh          582371     242109      12.9366     1.162      281220    614084   248528       11.86      1.094    271791$
+$
+$
+$
+$
+                                                             63$
+^LTable: 3.2 Estimates of Transplant Aman (L.T), 2020-21 to 2021-22.$
+> build · deepseek-v4.1-flash-free
+=== 2026-12-15T23:05:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 1502134 Dec 15 22:51 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  420459 Dec 15 22:51 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin   91748 Dec 15 22:51 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-15T23:36:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 1502134 Dec 15 22:51 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  420459 Dec 15 22:51 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin   91748 Dec 15 22:51 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T00:07:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 1502134 Dec 15 22:51 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  420459 Dec 15 22:51 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin   91748 Dec 15 22:51 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T00:38:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 1502134 Dec 15 22:51 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  420459 Dec 15 22:51 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin   91748 Dec 15 22:51 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T01:09:09 ===
+opencode_procs=1
+deliverables_count=3
+1
+--deliv--
+-rw-rw-r-- 1 admin admin 1502134 Dec 15 22:51 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  420459 Dec 15 22:51 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin   91748 Dec 15 22:51 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T01:40:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 1949007 Dec 16 01:36 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  505524 Dec 16 01:36 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  100904 Dec 16 01:36 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T02:11:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 1949007 Dec 16 01:36 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  505524 Dec 16 01:36 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  100904 Dec 16 01:36 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T02:42:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T03:13:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T03:44:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T04:15:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T04:46:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T05:17:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T05:48:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T06:19:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T06:50:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T07:21:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T07:52:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T08:23:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T08:54:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T09:25:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T09:56:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T10:27:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T10:58:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T11:29:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T12:00:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T12:31:08 ===
+opencode_procs=2
+deliverables_count=3
+2
+--deliv--
+-rw-rw-r-- 1 admin admin 2016860 Dec 16 02:33 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  515475 Dec 16 02:33 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T13:02:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2029513 Dec 16 12:38 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516649 Dec 16 12:38 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T13:33:08 ===
+opencode_procs=1
+deliverables_count=3
+1
+--deliv--
+-rw-rw-r-- 1 admin admin 2029513 Dec 16 12:38 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516649 Dec 16 12:38 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T14:04:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2029513 Dec 16 12:38 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516649 Dec 16 12:38 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T14:35:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2029513 Dec 16 12:38 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516649 Dec 16 12:38 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T15:06:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2029513 Dec 16 12:38 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516649 Dec 16 12:38 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T15:37:08 ===
+opencode_procs=1
+deliverables_count=3
+1
+--deliv--
+-rw-rw-r-- 1 admin admin 2029513 Dec 16 12:38 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516649 Dec 16 12:38 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  104490 Dec 16 02:33 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T16:08:09 ===
+opencode_procs=1
+deliverables_count=3
+1
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T16:39:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T17:10:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T17:41:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T18:12:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T18:43:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T19:14:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T19:45:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T20:16:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T20:47:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T21:18:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T21:49:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T22:20:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T22:51:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T23:22:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-16T23:53:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T00:24:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T00:55:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T01:26:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T01:57:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T02:28:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T02:59:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T03:30:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T04:01:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T04:32:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T05:03:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T05:34:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T06:05:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T06:36:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  516438 Dec 16 15:59 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T07:07:09 ===
+opencode_procs=1
+deliverables_count=3
+1
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 07:06 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T07:38:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 07:06 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T08:09:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 07:06 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T08:40:08 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 07:06 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T09:11:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 07:06 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T09:42:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 07:06 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T10:13:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 07:06 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T10:44:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 10:39 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T11:15:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 10:39 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T11:46:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 10:39 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T12:17:09 ===
+opencode_procs=0
+deliverables_count=3
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 10:39 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T12:48:09 ===
+opencode_procs=0
+deliverables_count=7
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin 2107630 Dec 17 12:22 /home/admin/agri-dataset/district_data_imputed.csv
+-rw-rw-r-- 1 admin admin 2037489 Dec 17 12:22 /home/admin/agri-dataset/district_data_missing.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 10:39 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  534505 Dec 17 12:22 /home/admin/agri-dataset/division_data_imputed.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 12:22 /home/admin/agri-dataset/division_data_missing.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T13:19:09 ===
+opencode_procs=0
+deliverables_count=7
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin 2107630 Dec 17 12:22 /home/admin/agri-dataset/district_data_imputed.csv
+-rw-rw-r-- 1 admin admin 2037489 Dec 17 12:22 /home/admin/agri-dataset/district_data_missing.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 10:39 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  534505 Dec 17 12:22 /home/admin/agri-dataset/division_data_imputed.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 12:22 /home/admin/agri-dataset/division_data_missing.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.
+=== 2026-12-17T13:50:09 ===
+opencode_procs=0
+deliverables_count=7
+0
+--deliv--
+-rw-rw-r-- 1 admin admin 2037489 Dec 16 15:59 /home/admin/agri-dataset/district_data.csv
+-rw-rw-r-- 1 admin admin 2107630 Dec 17 12:22 /home/admin/agri-dataset/district_data_imputed.csv
+-rw-rw-r-- 1 admin admin 2037489 Dec 17 12:22 /home/admin/agri-dataset/district_data_missing.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 10:39 /home/admin/agri-dataset/division_data.csv
+-rw-rw-r-- 1 admin admin  534505 Dec 17 12:22 /home/admin/agri-dataset/division_data_imputed.csv
+-rw-rw-r-- 1 admin admin  517300 Dec 17 12:22 /home/admin/agri-dataset/division_data_missing.csv
+-rw-rw-r-- 1 admin admin  105976 Dec 16 15:59 /home/admin/agri-dataset/validate_report.txt
+--log--
+1.2.36 81 ['broadcast', 'transplant', 'hyv', 'total'] ['2009-10']
+1.2.37 82 ['broadcast', 'transplant', 'hyv', 'total'] ['2010-11']
+1.2.38 83 ['broadcast', 'transplant', 'hyv', 'total'] ['2011-12']
+1.2.39 84 ['broadcast', 'transplant', 'hyv', 'total'] ['2012-13']
+1.2.40 85 ['broadcast', 'transplant', 'hyv', 'total'] ['2013-14']
+1.2.41 86 ['broadcast', 'transplant', 'hyv', 'total'] ['2014-15']
+> build · deepseek-v4.1-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.

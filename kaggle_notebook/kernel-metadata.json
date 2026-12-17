@@ -1,0 +1,13 @@
+{
+  "id": "shihabdev20/bangladesh-agriculture-1970-2025-analysis",
+  "title": "Bangladesh Agriculture 1970-2025 Analysis",
+  "code_file": "bangladesh-agriculture-analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [],
+  "dataset_sources": ["shihabdev20/bangladesh-agriculture-crops-1970-2025"],
+  "kernel_sources": []
+}
